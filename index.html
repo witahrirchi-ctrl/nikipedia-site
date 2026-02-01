@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikipedia — Xush kelibsiz</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Import an external font for a modern look -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Intro overlay: dark backdrop with golden animated text -->
+  <div id="intro" class="intro-visible">
+    <div class="intro-content">
+      <h1 class="logo-text">Nikipedia</h1>
+      <p class="subtitle">Loyihalar maydoniga xush kelibsiz</p>
+      <button id="start-button" class="glass-button">Boshlash</button>
+    </div>
+  </div>
+
+  <!-- Main application container (hidden until intro is dismissed) -->
+  <div id="main" class="main-hidden">
+    <!-- Rain effect layer -->
+    <div id="rain-layer"></div>
+    <!-- Glassy backdrop overlay to simulate transparent glass effect -->
+    <div id="glass-overlay"></div>
+
+    <!-- Login form -->
+    <div id="login-section" class="card">
+      <h2 class="section-title">Kirish</h2>
+      <input id="username" class="input" type="text" placeholder="Foydalanuvchi nomi">
+      <input id="password" class="input" type="password" placeholder="Parol">
+      <button id="login-button" class="primary-button">Kirish</button>
+    </div>
+
+    <!-- Editor area shown after login -->
+    <div id="editor-section" class="card hidden">
+      <div class="editor-header">
+        <h2 class="section-title">Post qoʼshish</h2>
+        <button id="logout-button" class="secondary-button">Chiqish</button>
+      </div>
+      <input id="post-title" class="input" type="text" placeholder="Sarlavha">
+      <textarea id="post-content" class="textarea" placeholder="Matn yoki tavsif"></textarea>
+      <input id="post-file" class="input" type="file" accept="image/*,video/*,audio/*">
+      <button id="add-post-button" class="primary-button">Qoʼshish</button>
+    </div>
+
+    <!-- Posts display container -->
+    <div id="posts-container" class="posts"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
